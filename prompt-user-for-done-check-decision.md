@@ -8,6 +8,10 @@ before you install anything:
 > This project has no done-check decision. Do you want me to set up the Pi stop hook and a
 > ./verify script here?
 
+Record the answer at once. When the human answers, your next tool call writes
+`.rook-loop/decision`, before you reply or start other work. Do not keep the answer only in the
+conversation: a later session cannot see it, so it would ask again.
+
 Write their answer to `.rook-loop/decision`, one line:
 
 - `on` — the human wants the hook and the done check here.
