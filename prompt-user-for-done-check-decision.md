@@ -1,4 +1,4 @@
-# Ask Before Setting Up a Done Check
+# Prompt the User for a Done-Check Decision
 
 At the start of work in a project, check for `.rook-loop/decision`.
 

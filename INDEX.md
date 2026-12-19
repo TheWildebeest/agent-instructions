@@ -5,4 +5,4 @@
 - [Maintain Agent Instructions](./maintain-instructions.md)
 - [No Silent Substitution](./no-silent-substitution.md)
 - [Wait Without a Clock](./wait-without-a-clock.md)
-- [Ask Before Setting Up a Done Check](./ask-before-done-check-setup.md)
+- [Prompt the User for a Done-Check Decision](./prompt-user-for-done-check-decision.md)
